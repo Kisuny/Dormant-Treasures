@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "enigmaticlegacyplus:revival_leaf",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:blazing_core",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:lost_engine",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:angel_blessing",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:eye_of_nebula",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:forger_gem",
+      "required": false
+    }
+  ]
+}

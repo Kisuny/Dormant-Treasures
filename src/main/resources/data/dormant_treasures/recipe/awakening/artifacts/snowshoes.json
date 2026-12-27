@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:snowshoes"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:snowshoes",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:snow_block"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:rabbit_hide"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:light_blue_pigment"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:light_blue_dye"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

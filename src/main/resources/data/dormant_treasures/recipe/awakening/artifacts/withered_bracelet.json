@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:withered_bracelet"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:withered_bracelet",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:soul_sand"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:wither_skeleton_skull"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:exhale_of_the_horned_one"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:soul_lantern"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

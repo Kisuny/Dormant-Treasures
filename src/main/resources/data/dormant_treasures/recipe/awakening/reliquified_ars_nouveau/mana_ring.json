@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquified_ars_nouveau:mana_ring"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "reliquified_ars_nouveau:mana_ring",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:sourceberry_bush"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:source_gem_block"
+      },
+      "count": 4
+    }
+  ]
+}

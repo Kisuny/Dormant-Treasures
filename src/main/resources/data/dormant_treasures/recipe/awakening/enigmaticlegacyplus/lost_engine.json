@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:lost_engine"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:lost_engine",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "modern_industrialization:large_motor"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:dispenser"
+        },
+        "count": 4
+      }
+    },
+    {
+      "ingredient": {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:comparator"
+        },
+        "count": 4
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:piston"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      },
+      "count": 8
+    }
+  ]
+}

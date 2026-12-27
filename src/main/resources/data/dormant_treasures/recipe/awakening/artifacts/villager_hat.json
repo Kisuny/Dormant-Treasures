@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:villager_hat"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:villager_hat",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:hay_block"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:bread"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:attuned_stone"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:emerald"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

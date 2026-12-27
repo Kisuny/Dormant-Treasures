@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:springy_boot"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:springy_boot",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:slime_block"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:feather"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:lime_pigment"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:lime_dye"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

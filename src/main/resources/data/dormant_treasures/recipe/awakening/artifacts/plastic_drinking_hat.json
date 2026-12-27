@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:plastic_drinking_hat"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:plastic_drinking_hat",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:bamboo"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "farmersdelight:apple_cider"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:apple"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:red_pigment"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:red_dye"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

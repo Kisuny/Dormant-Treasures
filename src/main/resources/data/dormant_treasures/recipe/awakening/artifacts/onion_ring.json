@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:onion_ring"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:onion_ring",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "farmersdelight:onion"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:beetroot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:vegetal"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:glow_berries"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

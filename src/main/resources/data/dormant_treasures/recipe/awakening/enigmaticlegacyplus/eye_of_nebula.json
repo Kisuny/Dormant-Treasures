@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:eye_of_nebula"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:eye_of_nebula",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "malum:arcane_spirit"
+      },
+      "count": 16,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:amethyst_shard"
+        },
+        "count": 16
+      }
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:source_gem"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:lapis_lazuli"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:chorus_fruit"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:ender_eye"
+      },
+      "count": 4
+    }
+  ]
+}

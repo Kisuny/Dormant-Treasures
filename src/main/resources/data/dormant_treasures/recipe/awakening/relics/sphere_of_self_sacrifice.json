@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:sphere_of_self_sacrifice"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:sphere_of_self_sacrifice",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:nether_wart"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:golden_apple"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "hexerei:blood_bottle"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:redstone"
+        },
+        "count": 16
+      }
+    }
+  ]
+}

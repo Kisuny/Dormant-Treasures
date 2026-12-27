@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:forgotten_ice"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:forgotten_ice",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "minecraft:powder_snow_bucket"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:snowball"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:blue_ice"
+      },
+      "count": 8
+    }
+  ]
+}

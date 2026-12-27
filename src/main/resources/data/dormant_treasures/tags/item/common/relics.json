@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "relics:chef_hat",
+      "required": false
+    },
+    {
+      "id": "relics:rider_flute",
+      "required": false
+    },
+    {
+      "id": "relics:springy_boot",
+      "required": false
+    },
+    {
+      "id": "relics:cut_glass_boot",
+      "required": false
+    },
+    {
+      "id": "relics:leafy_mantle",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:golden_hook"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:golden_hook",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:experience_bottle"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "cognition:cognitive_flux"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:lapis_lazuli"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

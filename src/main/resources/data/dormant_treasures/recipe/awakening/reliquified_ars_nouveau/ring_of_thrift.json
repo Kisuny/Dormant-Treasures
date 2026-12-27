@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquified_ars_nouveau:ring_of_thrift"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "reliquified_ars_nouveau:ring_of_thrift",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:copper_block"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:starbuncle_shards"
+      },
+      "count": 1
+    }
+  ]
+}

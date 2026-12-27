@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:ocean_stone"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:ocean_stone",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "minecraft:nautilus_shell"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:prismarine_crystals"
+      },
+      "count": 8
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:running_shoes"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:running_shoes",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sugar"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:rabbit_foot"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "eidolon_repraised:quicken_incense"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:blaze_powder"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

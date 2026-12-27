@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:golem_heart"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:golem_heart",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_block"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:poppy"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:carved_pumpkin"
+      },
+      "count": 1
+    }
+  ]
+}

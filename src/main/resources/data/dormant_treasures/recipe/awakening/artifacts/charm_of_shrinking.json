@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:charm_of_shrinking"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:charm_of_shrinking",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:red_mushroom"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:brown_mushroom"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:mutandis"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:fermented_spider_eye"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

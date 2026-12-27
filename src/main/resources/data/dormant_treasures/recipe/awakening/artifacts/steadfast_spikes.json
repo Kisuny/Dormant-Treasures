@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:steadfast_spikes"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:steadfast_spikes",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:pointed_dripstone"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "paganbless:black_thorn_log"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:cactus"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

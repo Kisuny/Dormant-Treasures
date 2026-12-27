@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:cut_glass_boot"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:cut_glass_boot",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glass"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:radiant_glass"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:sea_lantern"
+        },
+        "count": 2
+      }
+    }
+  ]
+}

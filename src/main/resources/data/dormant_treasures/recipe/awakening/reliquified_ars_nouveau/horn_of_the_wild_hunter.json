@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquified_ars_nouveau:horn_of_the_wild_hunter"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "reliquified_ars_nouveau:horn_of_the_wild_hunter",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:goat_horn"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:tongue_of_dog"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:bone"
+        },
+        "count": 16
+      }
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:wilden_horn"
+      },
+      "count": 2
+    }
+  ]
+}

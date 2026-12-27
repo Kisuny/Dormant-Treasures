@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:charm_of_sinking"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:charm_of_sinking",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:chain"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:prismarine_shard"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:tear_of_the_goddess"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:ghast_tear"
+        },
+        "count": 1
+      }
+    }
+  ]
+}

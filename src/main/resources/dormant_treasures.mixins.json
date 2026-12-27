@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.kisuny.dormant_treasures.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CommonHooksMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

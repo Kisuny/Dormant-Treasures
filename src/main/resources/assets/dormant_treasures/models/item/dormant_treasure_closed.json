@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dormant_treasures:item/dormant_treasure",
+    "layer1": "dormant_treasures:item/dormant_treasure_gem"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:the_necklace"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:the_necklace",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "thaumaturge:salis_mundus"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:glowstone_dust"
+        },
+        "count": 16
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumaturge:warded_glass"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:tinted_glass"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:experience_bottle"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_block"
+      },
+      "count": 4
+    }
+  ]
+}

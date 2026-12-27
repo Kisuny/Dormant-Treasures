@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:cloud_in_a_bottle"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:cloud_in_a_bottle",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glass_bottle"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:wind_charge"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:whiff_of_magic"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:phantom_membrane"
+        },
+        "count": 2
+      }
+    }
+  ]
+}

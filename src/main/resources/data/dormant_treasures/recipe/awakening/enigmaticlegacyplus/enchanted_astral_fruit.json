@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:enchanted_astral_fruit"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:enchanted_astral_fruit",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "minecraft:chorus_fruit"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "enigmaticlegacyplus:astral_dust"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:shulker_shell"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:star_fragment"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:end_rod"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:godforged_pearl"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:nether_star"
+        },
+        "count": 1
+      }
+    }
+  ]
+}

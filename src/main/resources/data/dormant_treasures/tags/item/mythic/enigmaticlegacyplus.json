@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "enigmaticlegacyplus:void_pearl",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:spellcore",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:enigmatic_eye",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:the_necklace",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:hell_blade_charm",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:enchanted_ichor_bottle",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:void_tome",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:enchanted_astral_fruit",
+      "required": false
+    }
+  ]
+}

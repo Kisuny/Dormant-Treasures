@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:antidote_vessel"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:antidote_vessel",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:honey_bottle"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:spider_eye"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:odour_of_purity"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:milk_bucket"
+        },
+        "count": 1
+      }
+    }
+  ]
+}

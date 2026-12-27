@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:midnight_mantle"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:midnight_mantle",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:black_wool"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:phantom_membrane"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:moonstone_shard"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:echo_shard"
+        },
+        "count": 2
+      }
+    }
+  ]
+}

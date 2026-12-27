@@ -1,0 +1,54 @@
+{
+  "type": "dormant_treasures:awakening",
+  "tier": "dormant_treasures:common",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:attuned_stone"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:emerald"
+        },
+        "count": 4
+      }
+    },
+    {
+      "ingredient": {
+        "item": "cognition:cognitive_flux"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:lapis_lazuli"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:vegetal"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:glow_berries"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

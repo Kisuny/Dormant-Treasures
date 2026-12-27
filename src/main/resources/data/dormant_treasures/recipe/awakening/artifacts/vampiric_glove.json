@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:vampiric_glove"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:vampiric_glove",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "hexerei:blood_bottle"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:redstone"
+        },
+        "count": 16
+      }
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:wool_of_bat"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:phantom_membrane"
+        },
+        "count": 4
+      }
+    },
+    {
+      "ingredient": {
+        "item": "eidolon_repraised:lesser_soul_gem"
+      },
+      "count": 1,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:ghast_tear"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

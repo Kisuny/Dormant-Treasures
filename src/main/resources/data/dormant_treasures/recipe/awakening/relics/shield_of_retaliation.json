@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:shield_of_retaliation"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:shield_of_retaliation",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_block"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:chain"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "thaumaturge:stone_arcane"
+      },
+      "count": 16,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:polished_deepslate"
+        },
+        "count": 16
+      }
+    }
+  ]
+}

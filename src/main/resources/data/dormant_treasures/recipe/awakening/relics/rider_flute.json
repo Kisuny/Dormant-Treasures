@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:rider_flute"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:rider_flute",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:golden_carrot"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:bamboo"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "paganbless:chopped_lavender"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:allium"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

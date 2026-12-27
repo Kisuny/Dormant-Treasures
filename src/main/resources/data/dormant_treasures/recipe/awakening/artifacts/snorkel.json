@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:snorkel"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:snorkel",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sponge"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:bamboo"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:mermaids_gem"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:heart_of_the_sea"
+        },
+        "count": 1
+      }
+    }
+  ]
+}

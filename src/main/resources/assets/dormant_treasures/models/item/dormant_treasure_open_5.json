@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dormant_treasures:item/dormant_treasure_window_5"
+  }
+}

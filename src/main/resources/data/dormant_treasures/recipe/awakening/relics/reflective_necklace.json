@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:reflective_necklace"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:reflective_necklace",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:luminous_crystal_shard"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:diamond"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:tinted_glass"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:quartz"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "thaumaturge:quicksilver"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:prismarine_crystals"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

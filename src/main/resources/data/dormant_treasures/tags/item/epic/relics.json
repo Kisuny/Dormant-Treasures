@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "relics:chorus_staff",
+      "required": false
+    },
+    {
+      "id": "relics:shield_of_retaliation",
+      "required": false
+    },
+    {
+      "id": "relics:reflective_necklace",
+      "required": false
+    },
+    {
+      "id": "relics:sphere_of_self_sacrifice",
+      "required": false
+    },
+    {
+      "id": "relics:jellyfish_necklace",
+      "required": false
+    },
+    {
+      "id": "relics:roller_skate",
+      "required": false
+    },
+    {
+      "id": "relics:piglin_mask",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquified_ars_nouveau:emblem_of_devotion"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "reliquified_ars_nouveau:emblem_of_devotion",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:ender_eye"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:blank_parchment"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:drygmy_shard"
+      },
+      "count": 1
+    }
+  ]
+}

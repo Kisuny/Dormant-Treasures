@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:clot_of_time"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:clot_of_time",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:clock"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "thaumaturge:amber"
+      },
+      "count": 16,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:honeycomb"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "malum:refined_soulstone"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:echo_shard"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "itemGroup.dormant_treasures": "Dormant Treasures",
+  "item.dormant_treasures.dormant_treasure": "Спящее сокровище",
+  "item.dormant_treasures.dormant_treasure.common": "Спящее сокровище [Обычное]",
+  "item.dormant_treasures.dormant_treasure.epic": "Спящее сокровище [Эпическое]",
+  "item.dormant_treasures.dormant_treasure.mythic": "Спящее сокровище [Мифическое]",
+  "item.dormant_treasures.dormant_treasure.tooltip": "Спит внутри скорлупы. Возьми в руку и нажми %s, чтобы покормить.",
+  "item.dormant_treasures.treasure_dust": "Пыль сокровищ",
+  "dormant_treasures.strike": "Бей по скорлупе в такт её пульсу [%s]"
+}

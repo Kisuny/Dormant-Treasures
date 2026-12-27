@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:enchanted_ichor_bottle"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:enchanted_ichor_bottle",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "enigmaticlegacyplus:ichor_droplet"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:honey_bottle"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "malum:sacred_spirit"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:glistering_melon_slice"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:enchanted_golden_apple"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:godforged_pearl"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:nether_star"
+        },
+        "count": 1
+      }
+    }
+  ]
+}

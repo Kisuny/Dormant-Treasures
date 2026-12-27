@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:cowboy_hat"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:cowboy_hat",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:lead"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "thaumaturge:tallow"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:honeycomb"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

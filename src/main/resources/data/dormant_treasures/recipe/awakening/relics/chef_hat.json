@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:chef_hat"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:chef_hat",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "farmersdelight:minced_beef"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:cooked_beef"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "farmersdelight:canvas"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:white_wool"
+        },
+        "count": 4
+      }
+    },
+    {
+      "ingredient": {
+        "item": "hexerei:sage"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:fern"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

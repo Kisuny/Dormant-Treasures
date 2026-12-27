@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:novelty_drinking_hat"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:novelty_drinking_hat",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "farmersdelight:straw"
+      },
+      "count": 8,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:wheat"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "farmersdelight:hot_cocoa"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:cocoa_beans"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:yellow_pigment"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:yellow_dye"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

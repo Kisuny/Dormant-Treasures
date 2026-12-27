@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "treasure_dust",
+  "ingredients": [
+    {
+      "type": "dormant_treasures:shell",
+      "tier": "dormant_treasures:mythic"
+    }
+  ],
+  "result": {
+    "id": "dormant_treasures:treasure_dust",
+    "count": 3
+  }
+}

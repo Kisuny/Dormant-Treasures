@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:void_pearl"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:void_pearl",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "modern_industrialization:oblivion_alloy_ingot"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_ingot"
+        },
+        "count": 1
+      }
+    },
+    {
+      "ingredient": {
+        "item": "malum:eldritch_spirit"
+      },
+      "count": 16,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:ender_eye"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:ender_pearl"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:crying_obsidian"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:echo_shard"
+      },
+      "count": 4
+    }
+  ]
+}

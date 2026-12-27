@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "reliquified_ars_nouveau:archmage_glove"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "reliquified_ars_nouveau:archmage_glove",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:lapis_block"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:magebloom_fiber"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "ars_nouveau:blank_thread"
+      },
+      "count": 2
+    }
+  ]
+}

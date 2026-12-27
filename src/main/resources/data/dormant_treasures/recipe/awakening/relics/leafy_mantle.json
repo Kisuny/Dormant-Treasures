@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "relics:leafy_mantle"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "relics:leafy_mantle",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "tag": "minecraft:leaves"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sweet_berries"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "enchanted:spanish_moss"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:vine"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

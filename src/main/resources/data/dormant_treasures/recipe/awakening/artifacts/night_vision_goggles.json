@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:night_vision_goggles"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:night_vision_goggles",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "dormant_treasures:treasure_dust"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "apotheosis:arcane_sands"
+      },
+      "count": 3,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:netherite_scrap"
+        },
+        "count": 2
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:golden_carrot"
+      },
+      "count": 16
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:tinted_glass"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:midnight_chip"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:ender_eye"
+        },
+        "count": 4
+      }
+    }
+  ]
+}

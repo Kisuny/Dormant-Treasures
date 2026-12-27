@@ -1,0 +1,10 @@
+{
+  "itemGroup.dormant_treasures": "Dormant Treasures",
+  "item.dormant_treasures.dormant_treasure": "Dormant Treasure",
+  "item.dormant_treasures.dormant_treasure.common": "Dormant Treasure [Common]",
+  "item.dormant_treasures.dormant_treasure.epic": "Dormant Treasure [Epic]",
+  "item.dormant_treasures.dormant_treasure.mythic": "Dormant Treasure [Mythic]",
+  "item.dormant_treasures.dormant_treasure.tooltip": "It sleeps inside the shell. Hold it and press %s to feed it.",
+  "item.dormant_treasures.treasure_dust": "Treasure Dust",
+  "dormant_treasures.strike": "Strike the shell in time with its pulse [%s]"
+}

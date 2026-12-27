@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "enigmaticlegacyplus:void_stone",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:golem_heart",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:ocean_stone",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:forgotten_ice",
+      "required": false
+    }
+  ]
+}

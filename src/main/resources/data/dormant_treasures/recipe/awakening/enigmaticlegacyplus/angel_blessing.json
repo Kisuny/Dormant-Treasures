@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "enigmaticlegacyplus:angel_blessing"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "enigmaticlegacyplus:angel_blessing",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "malum:aerial_spirit"
+      },
+      "count": 16,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:wind_charge"
+        },
+        "count": 16
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:feather"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:phantom_membrane"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:ghast_tear"
+      },
+      "count": 4
+    }
+  ]
+}

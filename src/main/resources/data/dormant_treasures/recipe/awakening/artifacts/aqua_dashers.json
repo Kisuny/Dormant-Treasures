@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "artifacts:aqua_dashers"
+    }
+  ],
+  "type": "dormant_treasures:awakening",
+  "treasure": "artifacts:aqua_dashers",
+  "steps": [
+    {
+      "ingredient": {
+        "item": "apotheosis:mysterious_scrap_metal"
+      },
+      "count": 2,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:copper_ingot"
+        },
+        "count": 8
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:lily_pad"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:sugar"
+      },
+      "count": 8
+    },
+    {
+      "ingredient": {
+        "item": "spectrum:cyan_pigment"
+      },
+      "count": 4,
+      "fallback": {
+        "ingredient": {
+          "item": "minecraft:cyan_dye"
+        },
+        "count": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "relics:ring_of_the_seven_deadly_sins",
+      "required": false
+    },
+    {
+      "id": "relics:experience_disperser",
+      "required": false
+    },
+    {
+      "id": "relics:midnight_mantle",
+      "required": false
+    },
+    {
+      "id": "relics:clot_of_time",
+      "required": false
+    },
+    {
+      "id": "relics:ghostly_mantle",
+      "required": false
+    },
+    {
+      "id": "relics:glitchy_mantle",
+      "required": false
+    },
+    {
+      "id": "relics:hunting_belt",
+      "required": false
+    },
+    {
+      "id": "relics:kinetic_belt",
+      "required": false
+    },
+    {
+      "id": "relics:astral_satchel",
+      "required": false
+    }
+  ]
+}
